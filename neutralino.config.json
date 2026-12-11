@@ -1,0 +1,60 @@
+{
+  "applicationId": "com.wheel.app",
+  "version": "0.1.0",
+  "defaultMode": "window",
+  "port": 0,
+  "url": "/",
+  "documentRoot": "/dist/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "exportAuthInfo": true,
+  "enableExtensions": true,
+  "nativeAllowList": [
+    "window.*",
+    "events.*",
+    "app.*",
+    "os.*",
+    "extensions.*",
+    "computer.*",
+    "debug.*"
+  ],
+  "logging": {
+    "enabled": true,
+    "writeToLogFile": true
+  },
+  "extensions": [
+    {
+      "id": "com.wheel.hotkeys",
+      "commandWindows": "node \"${NL_PATH}/extensions/global-hotkey/main.mjs\"",
+      "commandLinux": "node \"${NL_PATH}/extensions/global-hotkey/main.mjs\"",
+      "commandDarwin": "node \"${NL_PATH}/extensions/global-hotkey/main.mjs\""
+    }
+  ],
+  "modes": {
+    "window": {
+      "title": "Wheel",
+      "width": 320,
+      "height": 320,
+      "enableInspector": false,
+      "borderless": true,
+      "transparent": true,
+      "alwaysOnTop": true,
+      "skipTaskbar": true,
+      "maximize": false,
+      "hidden": true,
+      "resizable": false,
+      "exitProcessOnClose": true,
+      "injectGlobals": true
+    }
+  },
+  "cli": {
+    "binaryName": "wheel",
+    "resourcesPath": "/dist/",
+    "extensionsPath": "/extensions/",
+    "defaultExtensionsPath": "/extensions/",
+    "clientLibrary": "/node_modules/@neutralinojs/lib/dist/neutralino.js",
+    "binaryVersion": "6.11.0",
+    "clientVersion": "6.11.0"
+  }
+}

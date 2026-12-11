@@ -1,0 +1,26 @@
+# Wheel — roadmap (from idea_video.mp4)
+
+## Phase A — Radial converter (done on Windows)
+[x] Frosted-glass wheel, rounded petals, orange hover, hub pill shows hovered format
+[x] Context-aware petals: image -> 8 formats (own format removed), PDF -> DOCX/JPG/PNG/TXT, text -> DOCX/PDF
+[x] Windows: drag a file in Explorer/Desktop + hold Shift -> wheel appears under cursor
+[x] Release over a petal -> real conversion, saved next to the original (never overwrites: "name (1).ext")
+[x] Esc / release Shift cancels; Shift-less release over nothing cancels
+[x] Open animation (scale + fade)
+
+## Known gaps
+[ ] HEIC export (no HEVC encoder bundled; HEIC input works)
+[ ] Conversion toast (Windows balloon notifications are unreliable for unpackaged apps)
+[ ] macOS/Linux: native drag+Shift (only the Windows poller exists)
+[ ] Drags that start outside Explorer/Desktop (browser, etc.)
+
+## Phase C — Extra screens shown in the video (not started)
+[ ] Crop Image — aspect ratios, W/H, Reset / Apply  -> "<name> Cropped.jpg"
+[ ] Add BG — gradients, padding/corners/shadow, ratio, Save with Background -> "<name> Cropped With Background.png"
+    (the video does not show how these are opened from the wheel)
+
+## Backlog
+[ ] Settings: default output folder
+[ ] Tray icon + quit
+[ ] macOS / Linux packaging CI
+

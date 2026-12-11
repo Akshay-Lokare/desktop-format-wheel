@@ -1,0 +1,13 @@
+declare const NL_OS: "Linux" | "Darwin" | "Windows";
+declare const NL_VERSION: string;
+declare const NL_APPID: string;
+declare const NL_PORT: number;
+declare const NL_TOKEN: string;
+declare const NL_CWD: string;
+declare const NL_PATH: string;
+declare const NL_ARGS: string[];
+declare const NL_PID: number;
+declare const NL_RELEASE_MODE: string;
+declare const NL_EXTENABLED: boolean;
+declare const NL_COMMIT: string;
+declare const NL_CVERSION: string;
